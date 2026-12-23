@@ -1,6 +1,6 @@
 # Aviso de privacidad de MyWorkSpace
 
-Última actualización: 22 de diciembre de 2026
+Última actualización: 23 de diciembre de 2026
 
 **En resumen:** MyWorkSpace guarda tus datos en tu equipo. No tiene servidores propios, ni cuentas de usuario, ni publicidad, ni analítica. Su autor no recibe tus datos. Eso sí: para trabajar, la app los envía a los servicios que tú conectas, sobre todo a tu proveedor de IA.
 
@@ -27,7 +27,6 @@ La app también lee archivos de Claude Code, como tus sesiones, tu configuració
 | **Tu servidor de git** | Tu código, al subirlo | Al crear o actualizar ramas |
 | **Tus webs y API de prueba** | El usuario y la contraseña de prueba que configures | Si usas las pruebas o los recursos del backend |
 | **GitHub** (actualizaciones) | Tu dirección IP y un identificador aleatorio de la instalación | Al abrir la app instalada y cuando lo pides |
-| **Google** (`gstatic.com`) | Tu dirección IP, en una petición sin contenido | Cada minuto, para saber si hay internet; si falla, se repite cada pocos segundos hasta que vuelve |
 | **GitHub y Hugging Face** (voz) | Tu dirección IP | Solo si descargas componentes de voz |
 
 Los agentes también pueden visitar páginas web o usar otras herramientas y servidores MCP que tengas configurados, según los permisos que les des.
